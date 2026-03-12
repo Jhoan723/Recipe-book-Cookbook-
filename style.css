@@ -1,0 +1,103 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff7e6;
+    color: #333;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #ff704d;
+}
+
+/* Botones de filtros */
+#filtros {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#filtros button {
+    padding: 10px 15px;
+    margin: 5px;
+    font-size: 1rem;
+    border: 2px solid #ffb380;
+    border-radius: 5px;
+    background-color: #ff704d;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#filtros button:hover {
+    background-color: #ff9966;
+}
+
+#filtros button.active {
+    background-color: #ff9966;
+    border-color: #ff704d;
+}
+
+/* Buscador */
+#buscador {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#buscarReceta {
+    padding: 10px;
+    width: 80%;
+    max-width: 400px;
+    font-size: 1rem;
+    border: 2px solid #ffb380;
+    border-radius: 5px;
+}
+
+/* Recetas */
+#recetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.receta {
+    border: 2px solid #ffb380;
+    border-radius: 10px;
+    padding: 15px;
+    background-color: #fff1e6;
+    transition: transform 0.2s;
+}
+
+.receta:hover {
+    transform: translateY(-5px);
+}
+
+.receta img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.receta h2 {
+    color: #ff704d;
+    margin-bottom: 10px;
+}
+
+.receta h3 {
+    margin: 10px 0 5px;
+}
+
+.receta ul, .receta ol {
+    margin-left: 20px;
+}

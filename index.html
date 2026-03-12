@@ -1,0 +1,1427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Libro de Recetas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>📖 Mi Libro de Recetas</h1>
+    </header>
+
+    <main>
+        <!-- Filtros por categoría -->
+        <section id="filtros">
+            <button data-categoria="todas">Todas</button>
+            <button data-categoria="postre">Postres</button>
+            <button data-categoria="ensalada">Ensaladas</button>
+            <button data-categoria="principal">Platos Principales</button>
+            <button data-categoria="sopa">Sopas</button>
+            <button data-categoria="bebida">Bebidas</button>
+        </section>
+
+        <!-- Buscador -->
+        <section id="buscador">
+            <input type="text" id="buscarReceta" placeholder="Buscar receta...">
+        </section>
+
+        <!-- Recetas -->
+        <section id="recetas">
+            <!-- Postres -->
+            <div class="receta" data-categoria="postre">
+                <img src="https://i.pinimg.com/1200x/ff/e9/d3/ffe9d34021cea62c4cb55936ff9cba11.jpg" alt="Tarta de Chocolate">
+                <h2>Tarta de Chocolate</h2>
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>200 g de chocolate</li>
+                    <li>100 g de mantequilla</li>
+                    <li>150 g de azúcar</li>
+                    <li>3 huevos</li>
+                    <li>100 g de harina</li>
+                </ul>
+                <h3>Preparación:</h3>
+                <ol>
+                    <li>Derretir el chocolate con la mantequilla.</li>
+                    <li>Batir los huevos con el azúcar.</li>
+                    <li>Mezclar con la harina y el chocolate derretido.</li>
+                    <li>Hornear a 180°C por 25 minutos.</li>
+                </ol>
+            </div>
+
+
+            <div class="receta" data-categoria="postre">
+    <img src="https://i.pinimg.com/1200x/fe/24/e7/fe24e75a6595a9125ac2b814adf63685.jpg" alt="Galletas de Mantequilla">
+    <h2>Galletas de Mantequilla</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>200 g de mantequilla a temperatura ambiente</li>
+        <li>150 g de azúcar</li>
+        <li>1 huevo</li>
+        <li>300 g de harina</li>
+        <li>1 cucharadita de esencia de vainilla</li>
+        <li>Una pizca de sal</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Precalienta el horno a 180°C y prepara una bandeja con papel de hornear.</li>
+        <li>Bate la mantequilla con el azúcar hasta obtener una crema suave.</li>
+        <li>Añade el huevo y la vainilla, y mezcla bien.</li>
+        <li>Incorpora la harina y la pizca de sal poco a poco hasta formar una masa homogénea.</li>
+        <li>Forma bolitas con la masa y colócalas en la bandeja, dejando espacio entre ellas.</li>
+        <li>Aplasta ligeramente cada bolita con un tenedor o la palma de la mano.</li>
+        <li>Hornea durante 12–15 minutos o hasta que los bordes estén ligeramente dorados.</li>
+        <li>Deja enfriar sobre una rejilla antes de servir.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="postre">
+    <img src="https://i.pinimg.com/1200x/60/3d/42/603d42861ca7dd92b78de87773b61610.jpg" alt="Muffins de Vainilla">
+    <h2>Muffins de Vainilla</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>200 g harina</li>
+        <li>100 g azúcar</li>
+        <li>2 huevos</li>
+        <li>100 ml leche</li>
+        <li>50 g mantequilla derretida</li>
+        <li>1 cucharadita esencia de vainilla</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Precalentar horno a 180°C y preparar moldes de muffins.</li>
+        <li>Mezclar huevos, leche y mantequilla.</li>
+        <li>Incorporar harina, azúcar y vainilla hasta obtener masa homogénea.</li>
+        <li>Llenar moldes y hornear 20 minutos.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="postre">
+    <img src="https://i.pinimg.com/736x/d2/83/fd/d283fdc931207e156f071bee98858c61.jpg" alt="Brownie de Almendras">
+    <h2>Brownie de Almendras</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>150 g chocolate</li>
+        <li>100 g mantequilla</li>
+        <li>100 g azúcar</li>
+        <li>2 huevos</li>
+        <li>50 g harina</li>
+        <li>50 g almendras picadas</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Derretir chocolate y mantequilla.</li>
+        <li>Batir huevos con azúcar y mezclar con chocolate.</li>
+        <li>Agregar harina y almendras.</li>
+        <li>Hornear 25 min a 180°C.</li>
+    </ol>
+</div>
+
+            <div class="receta" data-categoria="postre">
+                <img src="https://i.pinimg.com/1200x/cc/ae/ab/ccaeabf7766f4f303dba162bc08c907e.jpg" alt="Brownies">
+                <h2>Brownies de Chocolate</h2>
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>150 g de chocolate</li>
+                    <li>100 g de mantequilla</li>
+                    <li>120 g de azúcar</li>
+                    <li>2 huevos</li>
+                    <li>50 g de harina</li>
+                </ul>
+                <h3>Preparación:</h3>
+                <ol>
+                    <li>Derretir el chocolate con mantequilla.</li>
+                    <li>Batir huevos con azúcar.</li>
+                    <li>Agregar la mezcla de chocolate y harina.</li>
+                    <li>Hornear a 180°C por 20 minutos.</li>
+                </ol>
+            </div>
+
+            <div class="receta" data-categoria="postre">
+                <img src="https://i.pinimg.com/1200x/8a/1e/20/8a1e202f96b730184e3dd5c939fb93a2.jpg" alt="Cheesecake">
+                <h2>Cheesecake Clásico</h2>
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>200 g galletas</li>
+                    <li>100 g mantequilla</li>
+                    <li>400 g queso crema</li>
+                    <li>150 g azúcar</li>
+                    <li>2 huevos</li>
+                </ul>
+                <h3>Preparación:</h3>
+                <ol>
+                    <li>Triturar galletas y mezclar con mantequilla.</li>
+                    <li>Forrar base de molde.</li>
+                    <li>Batir queso, azúcar y huevos, verter sobre la base.</li>
+                    <li>Hornear 50 minutos a 160°C.</li>
+                </ol>
+            </div>
+
+            <!-- Ensaladas -->
+            <div class="receta" data-categoria="ensalada">
+                <img src="https://i.pinimg.com/1200x/3a/47/a5/3a47a5001fe0a48d97b12cfb67e49b1d.jpg" alt="Ensalada de Quinoa">
+                <h2>Ensalada de Quinoa</h2>
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>1 taza de quinoa cocida</li>
+                    <li>Tomate cherry</li>
+                    <li>Pepino</li>
+                    <li>Aceite de oliva</li>
+                    <li>Limón</li>
+                </ul>
+                <h3>Preparación:</h3>
+                <ol>
+                    <li>Cocinar la quinoa.</li>
+                    <li>Mezclar con vegetales picados.</li>
+                    <li>Agregar aceite y limón al gusto.</li>
+                </ol>
+            </div>
+
+
+            <div class="receta" data-categoria="ensalada">
+    <img src="https://i.pinimg.com/736x/9e/ef/77/9eef773537b74e2600b8c4313bd6158e.jpg" alt="Ensalada Mediterránea">
+    <h2>Ensalada Mediterránea</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Tomate</li>
+        <li>Pepino</li>
+        <li>Aceitunas negras</li>
+        <li>Queso feta</li>
+        <li>Aceite de oliva</li>
+        <li>Orégano</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Picar todos los ingredientes y mezclar en un bol.</li>
+        <li>Añadir aceite y orégano al gusto.</li>
+        <li>Servir fresca.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="principal">
+    <img src="https://i.pinimg.com/736x/cb/ce/a8/cbcea8a81dcedc7e9dbfc3e5ea8982fa.jpg" alt="Pizza Casera">
+    <h2>Pizza Casera</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Masa para pizza</li>
+        <li>Salsa de tomate</li>
+        <li>Queso mozzarella</li>
+        <li>Jamón</li>
+        <li>Champiñones</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Precalentar horno a 200°C.</li>
+        <li>Extender masa y cubrir con salsa y queso.</li>
+        <li>Añadir jamón y champiñones.</li>
+        <li>Hornear 20 minutos.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="principal">
+    <img src="https://i.pinimg.com/736x/a7/b3/ff/a7b3ffa3593a62598d663504666fc013.jpg" alt="Arroz con Pollo">
+    <h2>Arroz con Pollo</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>200 g arroz</li>
+        <li>1 pechuga de pollo</li>
+        <li>Pimiento verde y rojo</li>
+        <li>Cebolla</li>
+        <li>Caldo de pollo</li>
+        <li>Aceite</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Sofreír pollo y vegetales en aceite.</li>
+        <li>Añadir arroz y caldo, cocinar hasta que el arroz esté listo.</li>
+        <li>Servir caliente.</li>
+    </ol>
+</div>
+
+
+<div class="receta" data-categoria="sopa">
+    <img src="https://i.pinimg.com/1200x/f3/5a/af/f35aaf03cfc9f509aea987e365982661.jpg" alt="Sopa de Lentejas">
+    <h2>Sopa de Lentejas</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>200 g lentejas</li>
+        <li>1 zanahoria</li>
+        <li>1 cebolla</li>
+        <li>1 diente de ajo</li>
+        <li>Caldo de verduras</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Sofreír cebolla, ajo y zanahoria.</li>
+        <li>Añadir lentejas y caldo, cocinar 25 minutos.</li>
+        <li>Servir caliente.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="sopa">
+    <img src="https://i.pinimg.com/736x/30/50/5f/30505f4e16f78dff2ebfb398c3cb33ea.jpg" alt="Sopa de Pollo">
+    <h2>Sopa de Pollo</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>1 pechuga de pollo</li>
+        <li>2 zanahorias</li>
+        <li>Apio</li>
+        <li>Caldo de pollo</li>
+        <li>Sal y pimienta</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Hervir pollo con zanahorias y apio.</li>
+        <li>Agregar caldo y sazonar.</li>
+        <li>Servir caliente.</li>
+    </ol>
+</div>
+
+
+<div class="receta" data-categoria="bebida">
+    <img src="https://i.pinimg.com/736x/a4/d8/7e/a4d87e09c9a3d271d5e97d92c213b1d4.jpg" alt="Batido de Mango">
+    <h2>Batido de Mango</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>1 mango</li>
+        <li>200 ml leche</li>
+        <li>Hielo</li>
+        <li>Miel al gusto</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Licuar todos los ingredientes hasta obtener mezcla cremosa.</li>
+        <li>Servir frío.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="bebida">
+    <img src="https://i.pinimg.com/1200x/a1/a5/ea/a1a5ea5b0cbc72e11af53fb984b201d4.jpg" alt="Smoothie Verde">
+    <h2>Smoothie Verde</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Espinaca</li>
+        <li>Plátano</li>
+        <li>Manzana</li>
+        <li>Agua o leche</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Licuar todos los ingredientes.</li>
+        <li>Servir frío.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="postre">
+    <img src="https://i.pinimg.com/736x/34/f9/ff/34f9ff5ab06bc8a4ebbad344aaf7e98c.jpg" alt="Panna Cotta">
+    <h2>Panna Cotta de Vainilla</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>500 ml crema de leche</li>
+        <li>50 g azúcar</li>
+        <li>2 hojas de gelatina</li>
+        <li>1 cucharadita esencia de vainilla</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Hidratar gelatina en agua fría.</li>
+        <li>Calentar crema con azúcar y vainilla, retirar del fuego.</li>
+        <li>Agregar gelatina, verter en moldes y refrigerar 4 horas.</li>
+    </ol>
+</div>
+
+
+<div class="receta" data-categoria="principal">
+    <img src="https://i.pinimg.com/1200x/25/ee/09/25ee095503a428c916f265b6a80467f3.jpg" alt="Quiche de Verduras">
+    <h2>Quiche de Verduras</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Masa quebrada</li>
+        <li>Huevos</li>
+        <li>Crema de leche</li>
+        <li>Espinaca, zanahoria y calabacín</li>
+        <li>Queso rallado</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Prehornear la masa 10 min a 180°C.</li>
+        <li>Batir huevos y crema, agregar vegetales y queso.</li>
+        <li>Hornear 25-30 min hasta dorar.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="sopa">
+    <img src="https://i.pinimg.com/736x/92/0c/61/920c61107fa3a2d2129c71be9c51adc7.jpg" alt="Crema de Brócoli">
+    <h2>Crema de Brócoli</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Brócoli</li>
+        <li>Patata</li>
+        <li>Cebolla</li>
+        <li>Caldo de verduras</li>
+        <li>Crema de leche</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Cocinar brócoli, patata y cebolla en caldo hasta ablandar.</li>
+        <li>Licuar y añadir crema.</li>
+        <li>Servir caliente.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="bebida">
+    <img src="https://i.pinimg.com/1200x/60/fe/5c/60fe5c743458d2df11ee8642c6c917f5.jpg" alt="Agua de Sandía">
+    <h2>Agua de Sandía</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Sandía</li>
+        <li>Agua</li>
+        <li>Hielo</li>
+        <li>Azúcar opcional</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Licuar sandía con agua.</li>
+        <li>Colar si se desea y endulzar.</li>
+        <li>Servir con hielo.</li>
+    </ol>
+</div>
+
+
+
+<div class="receta" data-categoria="postre">
+    <img src="https://i.pinimg.com/1200x/24/1f/40/241f40cdb81ee38b3d1e87a593c5ace7.jpg" alt="Tiramisú">
+    <h2>Tiramisú Clásico</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>250 g queso mascarpone</li>
+        <li>3 huevos</li>
+        <li>100 g azúcar</li>
+        <li>Bizcochos de soletilla</li>
+        <li>Café fuerte</li>
+        <li>Cacao en polvo</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Separar y batir claras y yemas con azúcar.</li>
+        <li>Mezclar yemas con mascarpone y claras montadas.</li>
+        <li>Remojar bizcochos en café y montar capas con crema.</li>
+        <li>Refrigerar 4 horas y espolvorear cacao antes de servir.</li>
+    </ol>
+</div>
+
+
+<div class="receta" data-categoria="principal">
+    <img src="https://i.pinimg.com/736x/72/90/b7/7290b7e9f26c74dfd38fda6f8346a92b.jpg" alt="Hamburguesas Caseras">
+    <h2>Hamburguesas Caseras</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Carne molida</li>
+        <li>Pan para hamburguesa</li>
+        <li>Lechuga</li>
+        <li>Tomate</li>
+        <li>Queso</li>
+        <li>Salsa al gusto</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Formar hamburguesas con la carne y cocinar a la plancha.</li>
+        <li>Armar con pan, lechuga, tomate, queso y salsa.</li>
+        <li>Servir caliente.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="principal">
+    <img src="https://i.pinimg.com/1200x/ad/9d/43/ad9d43848719ae7bd6359b0a5612ad2c.jpg" alt="Curry de Verduras">
+    <h2>Curry de Verduras</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Calabacín</li>
+        <li>Pimiento rojo</li>
+        <li>Zanahoria</li>
+        <li>Leche de coco</li>
+        <li>Pasta de curry</li>
+        <li>Aceite</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Sofreír verduras en aceite.</li>
+        <li>Añadir pasta de curry y leche de coco.</li>
+        <li>Cocinar 15 min y servir caliente.</li>
+    </ol>
+</div>
+
+
+            <div class="receta" data-categoria="ensalada">
+                <img src="https://i.pinimg.com/736x/f9/be/a1/f9bea17b6ace81729c5183fe4793c44b.jpg" alt="Ensalada César">
+                <h2>Ensalada César</h2>
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>Lechuga romana</li>
+                    <li>Crutones</li>
+                    <li>Queso parmesano</li>
+                    <li>Pollo a la plancha</li>
+                    <li>Aderezo César</li>
+                </ul>
+                <h3>Preparación:</h3>
+                <ol>
+                    <li>Mezclar la lechuga con crutones y queso.</li>
+                    <li>Agregar pollo y aderezo.</li>
+                    <li>Servir fresca.</li>
+                </ol>
+            </div>
+
+            <div class="receta" data-categoria="ensalada">
+                <img src="https://i.pinimg.com/1200x/70/30/08/703008ef18f689894a5946378d359dcb.jpg" alt="Ensalada Caprese">
+                <h2>Ensalada Caprese</h2>
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>Tomate</li>
+                    <li>Queso mozzarella</li>
+                    <li>Albahaca fresca</li>
+                    <li>Aceite de oliva</li>
+                    <li>Sal y pimienta</li>
+                </ul>
+                <h3>Preparación:</h3>
+                <ol>
+                    <li>Alternar rodajas de tomate y mozzarella.</li>
+                    <li>Añadir albahaca y aliñar con aceite, sal y pimienta.</li>
+                    <li>Servir fresca.</li>
+                </ol>
+            </div>
+
+            <!-- Platos Principales -->
+            <div class="receta" data-categoria="principal">
+                <img src="https://i.pinimg.com/1200x/50/5d/e5/505de53deb7dea6de79f2e288517db3a.jpg" alt="Pollo al Horno">
+                <h2>Pollo al Horno</h2>
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>1 pollo entero</li>
+                    <li>Sal y pimienta</li>
+                    <li>Limón</li>
+                    <li>Ajo y hierbas</li>
+                </ul>
+                <h3>Preparación:</h3>
+                <ol>
+                    <li>Precalentar horno a 200°C.</li>
+                    <li>Condimentar el pollo.</li>
+                    <li>Hornear 1 hora hasta dorar.</li>
+                </ol>
+            </div>
+
+
+            <div class="receta" data-categoria="sopa">
+    <img src="https://i.pinimg.com/1200x/f7/c2/cf/f7c2cf3c60b573608269e8f85077c91d.jpg" alt="Crema de Zanahoria">
+    <h2>Crema de Zanahoria</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Zanahorias</li>
+        <li>Cebolla</li>
+        <li>Caldo de verduras</li>
+        <li>Crema de leche</li>
+        <li>Sal y pimienta</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Cocinar zanahorias y cebolla en caldo.</li>
+        <li>Licuar y añadir crema.</li>
+        <li>Servir caliente.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="sopa">
+    <img src="https://i.pinimg.com/1200x/91/07/ce/9107ce29e71f321c977cf63c53c7d429.jpg" alt="Sopa Minestrone">
+    <h2>Sopa Minestrone</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Frijoles</li>
+        <li>Zanahoria</li>
+        <li>Apio</li>
+        <li>Pasta pequeña</li>
+        <li>Caldo de verduras</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Cocinar todos los ingredientes en caldo hasta que la pasta esté lista.</li>
+        <li>Servir caliente.</li>
+    </ol>
+</div>
+
+
+
+<div class="receta" data-categoria="bebida">
+    <img src="https://i.pinimg.com/736x/aa/e9/29/aae929d091740c4e143f4d393237d543.jpg" alt="Jugo de Piña">
+    <h2>Jugo de Piña Natural</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Piña fresca</li>
+        <li>Agua</li>
+        <li>Hielo</li>
+        <li>Azúcar al gusto</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Licuar piña con agua.</li>
+        <li>Endulzar al gusto y servir con hielo.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="bebida">
+    <img src="https://i.pinimg.com/736x/2e/06/65/2e06650ccdf16ff63fc01000e7798862.jpg" alt="Batido de Frutos Rojos">
+    <h2>Batido de Frutos Rojos</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Fresas, frambuesas y arándanos</li>
+        <li>Yogur natural</li>
+        <li>Miel</li>
+        <li>Hielo</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Licuar todos los ingredientes hasta obtener mezcla cremosa.</li>
+        <li>Servir frío.</li>
+    </ol>
+</div>
+<div class="receta" data-categoria="postre">
+    <img src="https://i.pinimg.com/736x/3e/3f/b9/3e3fb90262765741e57dd2f6b62b63bf.jpg" alt="Crepes con Nutella">
+    <h2>Crepes con Nutella</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>100 g harina</li>
+        <li>2 huevos</li>
+        <li>200 ml leche</li>
+        <li>Nutella</li>
+        <li>Mantequilla para freír</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Mezclar harina, huevos y leche hasta obtener masa líquida.</li>
+        <li>Freír crepes en sartén con mantequilla.</li>
+        <li>Rellenar con Nutella y servir.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="principal">
+    <img src="https://i.pinimg.com/736x/18/a2/f0/18a2f04bfc610345911273511d70921c.jpg" alt="Pollo al Curry">
+    <h2>Pollo al Curry</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Pechuga de pollo</li>
+        <li>Cebolla</li>
+        <li>Leche de coco</li>
+        <li>Pasta de curry</li>
+        <li>Aceite</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Sofreír cebolla y pollo en aceite.</li>
+        <li>Añadir pasta de curry y leche de coco.</li>
+        <li>Cocinar 20 min y servir con arroz.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="principal">
+    <img src="https://i.pinimg.com/1200x/d6/83/20/d68320dc0f72d00267ad091970792381.jpg" alt="Paella de Mariscos">
+    <h2>Paella de Mariscos</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Arroz</li>
+        <li>Calamares, camarones y mejillones</li>
+        <li>Caldo de pescado</li>
+        <li>Pimiento rojo y verde</li>
+        <li>Aceite y azafrán</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Sofreír pimientos y mariscos.</li>
+        <li>Añadir arroz y caldo con azafrán.</li>
+        <li>Cocinar hasta que el arroz esté tierno y servir.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="sopa">
+    <img src="https://i.pinimg.com/1200x/c0/79/9d/c0799dd1db8e75c04fb2e028216551b8.jpg" alt="Sopa Thai de Coco">
+    <h2>Sopa Thai de Coco</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Leche de coco</li>
+        <li>Pechuga de pollo</li>
+        <li>Champiñones</li>
+        <li>Pasta de curry rojo</li>
+        <li>Limón y cilantro</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Calentar leche de coco con pasta de curry.</li>
+        <li>Añadir pollo y champiñones, cocinar 10-15 min.</li>
+        <li>Servir con limón y cilantro fresco.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="bebida">
+    <img src="https://i.pinimg.com/1200x/81/e4/2b/81e42b1a21defb01c2c440afce6a55db.jpg" alt="Café Frappé">
+    <h2>Café Frappé</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Café instantáneo</li>
+        <li>Azúcar</li>
+        <li>Leche</li>
+        <li>Hielo</li>
+        <li>Crema batida (opcional)</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Batir café, azúcar y leche con hielo hasta espumar.</li>
+        <li>Servir con crema batida encima.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="bebida">
+    <img src="https://i.pinimg.com/736x/5b/c6/3e/5bc63e2b2bcdfea433413ee831e85aa8.jpg" alt="Agua Detox de Pepino">
+    <h2>Agua Detox de Pepino y Menta</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Agua</li>
+        <li>Pepino en rodajas</li>
+        <li>Hojas de menta</li>
+        <li>Limón</li>
+        <li>Hielo</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Añadir todos los ingredientes al agua.</li>
+        <li>Reposar 1 hora y servir fría.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="bebida">
+    <img src="https://i.pinimg.com/736x/59/7b/7b/597b7bb3e8877913353e91a3ce2af511.jpg" alt="Chocolate Caliente Spicy">
+    <h2>Chocolate Caliente con Canela</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Leche</li>
+        <li>Chocolate</li>
+        <li>Canela en polvo</li>
+        <li>Azúcar al gusto</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Calentar leche con chocolate y azúcar.</li>
+        <li>Agregar canela al servir.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="ensalada">
+    <img src="https://i.pinimg.com/736x/ae/47/71/ae4771d72d81d8affd3a14374dd1cbeb.jpg" alt="Ensalada Asiática de Fideos">
+    <h2>Ensalada Asiática de Fideos</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Fideos de arroz</li>
+        <li>Zanahoria rallada</li>
+        <li>Pimiento rojo y verde</li>
+        <li>Salsa de soja y sésamo</li>
+        <li>Cebolla verde</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Cocinar fideos y enfriar bajo agua.</li>
+        <li>Mezclar con verduras y cebolla.</li>
+        <li>Aliñar con salsa de soja y sésamo.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="ensalada">
+    <img src="https://i.pinimg.com/736x/58/dd/4e/58dd4e57d6a2dd30f73b5e88c920bcb0.jpg" alt="Ensalada de Aguacate y Pollo">
+    <h2>Ensalada de Aguacate y Pollo</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Pechuga de pollo cocida</li>
+        <li>Aguacate</li>
+        <li>Lechuga</li>
+        <li>Tomate cherry</li>
+        <li>Aderezo de yogur</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Trocear pollo y aguacate.</li>
+        <li>Mezclar con lechuga y tomate.</li>
+        <li>Agregar aderezo y servir.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="postre">
+    <img src="https://i.pinimg.com/736x/1b/44/25/1b44250274e37bacd4f88b1cefd0b432.jpg" alt="Panqueques con Miel">
+    <h2>Panqueques con Miel</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>100 g harina</li>
+        <li>2 huevos</li>
+        <li>200 ml leche</li>
+        <li>1 cucharada azúcar</li>
+        <li>Miel para servir</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Batir huevos con leche y azúcar.</li>
+        <li>Agregar harina y mezclar.</li>
+        <li>Hornear o freír en sartén antiadherente.</li>
+        <li>Servir con miel.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="postre">
+    <img src="https://i.pinimg.com/1200x/3f/06/73/3f0673fa19952ccfd7a82a1d37b2e1c2.jpg" alt="Crème Brûlée">
+    <h2>Crème Brûlée</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>4 yemas de huevo</li>
+        <li>50 g azúcar</li>
+        <li>500 ml nata (crema de leche)</li>
+        <li>Azúcar para caramelizar</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Batir yemas con azúcar.</li>
+        <li>Calentar nata y mezclar con yemas.</li>
+        <li>Hornear en baño maría 40 min a 160°C.</li>
+        <li>Caramelizar con azúcar y servir.</li>
+    </ol>
+</div>
+
+
+<div class="receta" data-categoria="sopa">
+    <img src="https://i.pinimg.com/736x/21/7e/d7/217ed712a338c7a394bdd3b6053b6829.jpg" alt="Crema de Espárragos">
+    <h2>Crema de Espárragos</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Espárragos verdes</li>
+        <li>Cebolla y ajo</li>
+        <li>Caldo de verduras</li>
+        <li>Crema de leche</li>
+        <li>Sal y pimienta</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Sofreír cebolla y ajo, añadir espárragos.</li>
+        <li>Agregar caldo y cocinar 10–15 min.</li>
+        <li>Licuar y añadir crema antes de servir.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="principal">
+    <img src="https://i.pinimg.com/736x/23/99/ad/2399ad4b623473546ff71ea1f564ae59.jpg" alt="Risotto de Champiñones">
+    <h2>Risotto de Champiñones</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Arroz arborio</li>
+        <li>Champiñones</li>
+        <li>Cebolla</li>
+        <li>Caldo de verduras</li>
+        <li>Queso parmesano</li>
+        <li>Mantequilla</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Sofreír cebolla y champiñones.</li>
+        <li>Agregar arroz y caldo gradualmente hasta cocer.</li>
+        <li>Incorporar mantequilla y parmesano al final.</li>
+    </ol>
+</div>
+
+
+
+<div class="receta" data-categoria="principal">
+    <img src="https://i.pinimg.com/736x/62/20/9a/62209ab76af5d9e9c1fa98e036ac81f2.jpg" alt="Salmón al Horno">
+    <h2>Salmón al Horno con Limón</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>4 filetes de salmón</li>
+        <li>Limón</li>
+        <li>Ajo picado</li>
+        <li>Sal y pimienta</li>
+        <li>Aceite de oliva</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Precalentar horno a 180°C.</li>
+        <li>Colocar salmón en bandeja y condimentar.</li>
+        <li>Agregar rodajas de limón encima.</li>
+        <li>Hornear 20 minutos y servir.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="bebida">
+    <img src="https://i.pinimg.com/1200x/97/25/ec/9725eca29432bd79fc5dbc34d1dffc75.jpg" alt="Lassi de Mango">
+    <h2>Lassi de Mango</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Mango maduro</li>
+        <li>Yogur natural</li>
+        <li>Leche</li>
+        <li>Miel</li>
+        <li>Hielo</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Licuar mango con yogur, leche y miel.</li>
+        <li>Servir frío con hielo.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="postre">
+    <img src="https://i.pinimg.com/1200x/c5/82/b8/c582b8af6f74161ae8a4a02e6076c51d.jpg" alt="Tarta de Manzana">
+    <h2>Tarta de Manzana</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>3 manzanas</li>
+        <li>200 g harina</li>
+        <li>100 g mantequilla</li>
+        <li>100 g azúcar</li>
+        <li>1 huevo</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Preparar masa con harina, mantequilla y huevo.</li>
+        <li>Colocar manzanas en rodajas sobre la masa.</li>
+        <li>Espolvorear azúcar y hornear 25-30 min a 180°C.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="bebida">
+    <img src="https://i.pinimg.com/736x/fc/67/37/fc673707f153263efe311c122465037f.jpg" alt="Agua de Jamaica">
+    <h2>Agua de Jamaica</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Flores de jamaica secas</li>
+        <li>Agua</li>
+        <li>Azúcar al gusto</li>
+        <li>Hielo</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Hervir flores de jamaica en agua 10 min.</li>
+        <li>Colar y endulzar al gusto.</li>
+        <li>Servir con hielo.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="ensalada">
+    <img src="https://i.pinimg.com/736x/4e/e6/fc/4ee6fc77d697d9488e5371ae628262e0.jpg" alt="Ensalada de Pepino y Yogur">
+    <h2>Ensalada de Pepino y Yogur</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>2 pepinos</li>
+        <li>200 g yogur natural</li>
+        <li>Eneldo</li>
+        <li>Limón</li>
+        <li>Sal y pimienta</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Pelar y cortar pepino en rodajas.</li>
+        <li>Mezclar con yogur, limón y eneldo.</li>
+        <li>Servir fría.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="ensalada">
+    <img src="https://i.pinimg.com/1200x/a5/cc/3e/a5cc3e415c27c6fdf6d86e56317f386f.jpg" alt="Ensalada de Remolacha">
+    <h2>Ensalada de Remolacha y Queso de Cabra</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Remolachas cocidas</li>
+        <li>Queso de cabra</li>
+        <li>Rúcula</li>
+        <li>Nueces</li>
+        <li>Aceite de oliva</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Cortar remolacha en cubos.</li>
+        <li>Mezclar con rúcula, queso y nueces.</li>
+        <li>Aliñar al gusto.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="principal">
+    <img src="https://i.pinimg.com/736x/a9/19/72/a9197287dbe9672797ee9fe2b9902437.jpg" alt="Ratatouille">
+    <h2>Ratatouille</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Berenjena</li>
+        <li>Calabacín</li>
+        <li>Pimiento</li>
+        <li>Tomate</li>
+        <li>Ajo y hierbas Provenzales</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Cortar verduras en láminas uniformes.</li>
+        <li>Colocar en fuente y rociar con aceite y hierbas.</li>
+        <li>Hornear 30 min a 180 °C.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="principal">
+    <img src="https://i.pinimg.com/736x/ca/50/27/ca50274837e6532f5badca5f278be7ea.jpg" alt="Pollo Teriyaki">
+    <h2>Pollo Teriyaki</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>500 g pechuga de pollo</li>
+        <li>Salsa de soja</li>
+        <li>Azúcar moreno</li>
+        <li>Ajo y jengibre</li>
+        <li>Aceite</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Mezclar soja, azúcar, ajo y jengibre.</li>
+        <li>Marinar el pollo 30 min.</li>
+        <li>Cocinar en sartén hasta dorar y reducir salsa.</li>
+    </ol>
+</div> 
+
+<div class="receta" data-categoria="postre">
+    <img src="https://i.pinimg.com/736x/95/d2/1b/95d21b841179e710bc7216ef76e71727.jpg" alt="Tarta de Coco">
+    <h2>Tarta de Coco</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>200 g harina</li>
+        <li>150 g azúcar</li>
+        <li>100 g coco rallado</li>
+        <li>2 huevos</li>
+        <li>100 g mantequilla</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Mezclar todos los ingredientes hasta formar masa.</li>
+        <li>Verter en molde engrasado.</li>
+        <li>Hornear 25–30 min a 180 °C.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="postre">
+    <img src="https://i.pinimg.com/736x/60/8e/92/608e925524f768adf6093fca6ad95321.jpg" alt="Trufas de Café">
+    <h2>Trufas de Café</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>200 g chocolate negro</li>
+        <li>100 ml café fuerte</li>
+        <li>100 ml nata (crema de leche)</li>
+        <li>Cacao para rebozar</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Calentar nata con café y verter sobre chocolate.</li>
+        <li>Mezclar hasta integrar y refrigerar 2 h.</li>
+        <li>Formar bolitas y rebozar en cacao.</li>
+    </ol>
+</div>
+
+            <div class="receta" data-categoria="principal">
+                <img src="https://i.pinimg.com/1200x/43/bf/cb/43bfcb253f7c6957f966366654f7a2f7.jpg" alt="Lasaña de Carne">
+                <h2>Lasaña de Carne</h2>
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>Placas de lasaña</li>
+                    <li>Carne molida</li>
+                    <li>Salsa de tomate</li>
+                    <li>Queso mozzarella</li>
+                    <li>Bechamel</li>
+                </ul>
+                <h3>Preparación:</h3>
+                <ol>
+                    <li>Cocinar carne con salsa de tomate.</li>
+                    <li>Intercalar placas, carne y queso.</li>
+                    <li>Hornear 30 minutos a 180°C.</li>
+                </ol>
+            </div>
+
+            <div class="receta" data-categoria="principal">
+                <img src="https://i.pinimg.com/736x/98/c7/a0/98c7a0e9282919af59e4bfecf65c317c.jpg" alt="Espaguetis a la Boloñesa">
+                <h2>Espaguetis a la Boloñesa</h2>
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>Espaguetis</li>
+                    <li>Carne molida</li>
+                    <li>Salsa de tomate</li>
+                    <li>Cebolla y ajo</li>
+                    <li>Queso parmesano</li>
+                </ul>
+                <h3>Preparación:</h3>
+                <ol>
+                    <li>Cocinar pasta.</li>
+                    <li>Saltear carne con cebolla y ajo, añadir salsa de tomate.</li>
+                    <li>Servir espaguetis con salsa y parmesano.</li>
+                </ol>
+            </div>
+
+            <!-- Sopas -->
+            <div class="receta" data-categoria="sopa">
+                <img src="https://i.pinimg.com/736x/09/4d/65/094d65bac25aa0a84676a17fdde14df5.jpg" alt="Sopa de Verduras">
+                <h2>Sopa de Verduras</h2>
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>Zanahoria, papa, calabacín</li>
+                    <li>Apio</li>
+                    <li>Caldo de verduras</li>
+                    <li>Sal y pimienta</li>
+                </ul>
+                <h3>Preparación:</h3>
+                <ol>
+                    <li>Hervir verduras en caldo.</li>
+                    <li>Salpimentar al gusto.</li>
+                    <li>Servir caliente.</li>
+                </ol>
+            </div>
+
+            <div class="receta" data-categoria="sopa">
+                <img src="https://i.pinimg.com/1200x/13/09/1a/13091adb51ca810043873099ee8dac47.jpg" alt="Crema de Calabaza">
+                <h2>Crema de Calabaza</h2>
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>Calabaza</li>
+                    <li>Cebolla</li>
+                    <li>Crema de leche</li>
+                    <li>Caldo de verduras</li>
+                </ul>
+                <h3>Preparación:</h3>
+                <ol>
+                    <li>Sofreír cebolla y calabaza.</li>
+                    <li>Agregar caldo y cocinar hasta ablandar.</li>
+                    <li>Licuar y añadir crema.</li>
+                </ol>
+            </div>
+
+
+
+        <div class="receta" data-categoria="principal">
+    <img src="https://i.pinimg.com/736x/99/b1/73/99b173e664c0be45042d303c1f46def3.jpg" alt="Filete de Salmón">
+    <h2>Filete de Salmón al Horno</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>2 filetes de salmón</li>
+        <li>Limón</li>
+        <li>Sal y pimienta</li>
+        <li>Aceite de oliva</li>
+        <li>Hierbas aromáticas</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Precalentar horno a 180°C.</li>
+        <li>Condimentar los filetes con sal, pimienta, limón y hierbas.</li>
+        <li>Hornear 20 minutos y servir.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="principal">
+    <img src="https://i.pinimg.com/736x/29/92/03/29920362619c660ee4d5e2c446b992f0.jpg" alt="Tacos de Pollo">
+    <h2>Tacos de Pollo</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Tortillas de maíz</li>
+        <li>Pollo a la plancha</li>
+        <li>Lechuga</li>
+        <li>Tomate</li>
+        <li>Salsa al gusto</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Rellenar las tortillas con pollo, lechuga y tomate.</li>
+        <li>Añadir salsa al gusto.</li>
+        <li>Servir inmediatamente.</li>
+    </ol>
+</div>
+
+            <!-- Bebidas -->
+            <div class="receta" data-categoria="bebida">
+                <img src="https://i.pinimg.com/736x/ec/34/8f/ec348fe6078cafb230750c91772f4a49.jpg" alt="Limonada">
+                <h2>Limonada Casera</h2>
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>Limones</li>
+                    <li>Agua</li>
+                    <li>Azúcar</li>
+                </ul>
+                <h3>Preparación:</h3>
+                <ol>
+                    <li>Exprimir limones.</li>
+                    <li>Mezclar con agua y azúcar.</li>
+                    <li>Servir con hielo.</li>
+                </ol>
+            </div>
+
+
+            <div class="receta" data-categoria="sopa">
+    <img src="https://i.pinimg.com/1200x/a5/c8/aa/a5c8aad6347172722980545128676f60.jpg" alt="Sopa de Tomate">
+    <h2>Sopa de Tomate</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>500 g tomates</li>
+        <li>1 cebolla</li>
+        <li>1 diente de ajo</li>
+        <li>Caldo de verduras</li>
+        <li>Sal y pimienta</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Sofreír cebolla y ajo.</li>
+        <li>Añadir tomates y caldo, cocinar 20 minutos.</li>
+        <li>Licuar y servir caliente.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="sopa">
+    <img src="https://i.pinimg.com/1200x/10/21/7a/10217a55916c7426846a5ef8590cfab0.jpg" alt="Crema de Champiñones">
+    <h2>Crema de Champiñones</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>200 g champiñones</li>
+        <li>1 cebolla</li>
+        <li>200 ml nata</li>
+        <li>Caldo de verduras</li>
+        <li>Sal y pimienta</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Sofreír cebolla y champiñones.</li>
+        <li>Añadir caldo y cocinar 10 minutos.</li>
+        <li>Licuar y añadir nata. Servir caliente.</li>
+    </ol>
+</div>
+
+            <div class="receta" data-categoria="bebida">
+                <img src="https://i.pinimg.com/1200x/bd/ce/31/bdce315aec719967075b1324c33e3b7d.jpg" alt="Smoothie de Fresa">
+                <h2>Smoothie de Fresa</h2>
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>Fresas</li>
+                    <li>Yogur natural</li>
+                    <li>Miel</li>
+                    <li>Hielo</li>
+                </ul>
+                <h3>Preparación:</h3>
+                <ol>
+                    <li>Licuar todos los ingredientes.</li>
+                    <li>Servir frío.</li>
+                </ol>
+            </div>
+
+            <div class="receta" data-categoria="bebida">
+    <img src="https://i.pinimg.com/1200x/83/f3/91/83f3911660d361794c2fbd924b7e0471.jpg" alt="Té Helado">
+    <h2>Té Helado</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>2 bolsitas de té negro</li>
+        <li>500 ml agua</li>
+        <li>Azúcar al gusto</li>
+        <li>Hielo</li>
+        <li>Rodajas de limón</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Hervir agua y añadir té, dejar reposar 5 minutos.</li>
+        <li>Endulzar al gusto y enfriar.</li>
+        <li>Servir con hielo y limón.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="bebida">
+    <img src="https://i.pinimg.com/736x/27/9f/8b/279f8b042e29016cdbe584760ed67b90.jpg" alt="Jugo de Naranja">
+    <h2>Jugo de Naranja Natural</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>4 naranjas</li>
+        <li>Hielo</li>
+        <li>Opcional: azúcar</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Exprimir las naranjas.</li>
+        <li>Agregar azúcar si se desea.</li>
+        <li>Servir frío con hielo.</li>
+    </ol>
+</div>
+
+
+             <div class="receta" data-categoria="postre">
+                <img src="https://i.pinimg.com/1200x/6d/8e/43/6d8e435c6058a421101452aa82214de7.jpg" alt="Cupcakes de Vainilla">
+                <h2>Cupcakes de Vainilla</h2>
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>120 g mantequilla</li>
+                    <li>120 g azúcar</li>
+                    <li>2 huevos</li>
+                    <li>120 g harina</li>
+                    <li>1 cucharadita de esencia de vainilla</li>
+                </ul>
+                <h3>Preparación:</h3>
+                <ol>
+                    <li>Batir mantequilla con azúcar.</li>
+                    <li>Añadir huevos y vainilla.</li>
+                    <li>Incorporar harina y mezclar.</li>
+                    <li>Hornear 20 minutos a 180°C.</li>
+                </ol>
+            </div>
+
+             <div class="receta" data-categoria="postre">
+                <img src="https://i.pinimg.com/1200x/d9/00/a2/d900a21ea05c3cea51189304c77a62a3.jpg" alt="Mousse de Chocolate">
+                <h2>Mousse de Chocolate</h2>
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>200 g chocolate negro</li>
+                    <li>3 huevos</li>
+                    <li>50 g azúcar</li>
+                    <li>200 ml nata para montar</li>
+                </ul>
+                <h3>Preparación:</h3>
+                <ol>
+                    <li>Derretir el chocolate y dejar enfriar.</li>
+                    <li>Separar claras y batir con azúcar.</li>
+                    <li>Montar la nata y mezclar con el chocolate y las claras.</li>
+                    <li>Refrigerar 2 horas antes de servir.</li>
+                </ol>
+            </div>
+
+
+
+        <div class="receta" data-categoria="postre">
+    <img src="https://i.pinimg.com/736x/e0/62/16/e06216b656aeebcfd5c94ef900de5be1.jpg" alt="Galletas de Avena">
+    <h2>Galletas de Avena</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>150 g avena</li>
+        <li>100 g mantequilla</li>
+        <li>100 g azúcar moreno</li>
+        <li>1 huevo</li>
+        <li>50 g pasas</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Mezclar todos los ingredientes.</li>
+        <li>Formar bolitas y aplastar en bandeja de horno.</li>
+        <li>Hornear 15 minutos a 180°C.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="postre">
+    <img src="https://i.pinimg.com/736x/cb/d3/07/cbd3076c0fe1ac5f42587bf0e4eeaa09.jpg" alt="Flan de Vainilla">
+    <h2>Flan de Vainilla</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>500 ml leche</li>
+        <li>4 huevos</li>
+        <li>100 g azúcar</li>
+        <li>1 cucharadita esencia de vainilla</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Batir huevos con azúcar y vainilla.</li>
+        <li>Agregar leche caliente poco a poco.</li>
+        <li>Hornear al baño María 45 minutos a 160°C.</li>
+    </ol>
+</div>
+
+
+             <div class="receta" data-categoria="ensalada">
+                <img src="https://i.pinimg.com/1200x/24/e2/3d/24e23d1864e824a1e97aa3bcec0f6160.jpg" alt="Ensalada de Espinacas">
+                <h2>Ensalada de Espinacas</h2>
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>Espinacas frescas</li>
+                    <li>Nueces</li>
+                    <li>Queso de cabra</li>
+                    <li>Fresas</li>
+                    <li>Aceite y vinagre balsámico</li>
+                </ul>
+                <h3>Preparación:</h3>
+                <ol>
+                    <li>Mezclar todos los ingredientes y aliñar.</li>
+                    <li>Servir fresca.</li>
+                </ol>
+            </div>
+
+
+        <div class="receta" data-categoria="ensalada">
+    <img src="https://i.pinimg.com/736x/c2/08/1b/c2081b07a674069b4d92fbea03798ff0.jpg" alt="Ensalada de Atún">
+    <h2>Ensalada de Atún</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>Lechuga</li>
+        <li>Atún en lata</li>
+        <li>Tomate</li>
+        <li>Maíz</li>
+        <li>Aceite y limón</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Mezclar todos los ingredientes en un bol.</li>
+        <li>Añadir aceite y limón al gusto.</li>
+        <li>Servir fresca.</li>
+    </ol>
+</div>
+
+<div class="receta" data-categoria="ensalada">
+    <img src="https://i.pinimg.com/1200x/37/2a/f9/372af9810f008928c0580b354e272d65.jpg" alt="Ensalada de Pasta">
+    <h2>Ensalada de Pasta</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>200 g pasta cocida</li>
+        <li>Pimiento rojo</li>
+        <li>Tomate cherry</li>
+        <li>Queso feta</li>
+        <li>Aceite de oliva</li>
+    </ul>
+    <h3>Preparación:</h3>
+    <ol>
+        <li>Mezclar todos los ingredientes en un bol.</li>
+        <li>Aliñar con aceite de oliva.</li>
+        <li>Servir fría.</li>
+    </ol>
+</div>
+
+
+         <div class="receta" data-categoria="ensalada">
+                <img src="https://i.pinimg.com/1200x/d6/37/e5/d637e5f47237aec02adcd44574e8017c.jpg" alt="Ensalada de Garbanzos">
+                <h2>Ensalada de Garbanzos</h2>
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>1 taza garbanzos cocidos</li>
+                    <li>Pimiento rojo</li>
+                    <li>Tomate</li>
+                    <li>Cebolla</li>
+                    <li>Aceite y limón</li>
+                     <li>pepino</li>
+                </ul>
+                <h3>Preparación:</h3>
+                <ol>
+                    <li>Mezclar todos los ingredientes en un bol.</li>
+                    <li>Añadir aceite y limón al gusto.</li>
+                    <li>Servir fresca.</li>
+                </ol>
+            </div>
+
+
+            <div class="receta" data-categoria="bebida">
+                <img src="https://i.pinimg.com/736x/6c/a1/58/6ca1580081dbda867e648e87caf31767.jpg" alt="Batido de Plátano">
+                <h2>Batido de Plátano</h2>
+                <h3>Ingredientes:</h3>
+                <ul>
+                    <li>Plátanos</li>
+                    <li>Leche</li>
+                    <li>Miel</li>
+                    <li>Hielo</li>
+                </ul>
+                <h3>Preparación:</h3>
+                <ol>
+                    <li>Licuar todos los ingredientes hasta obtener consistencia cremosa.</li>
+                    <li>Servir frío.</li>
+                </ol>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
